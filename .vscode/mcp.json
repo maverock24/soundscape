@@ -1,0 +1,117 @@
+{
+  // MCP Server Configuration for 2026 Template
+  // ==========================================
+  // Enable the servers relevant to your project.
+  // Agents will use these automatically when available.
+  //
+  // Required: Context7 (prevents hallucinated API references)
+  // Recommended: GitHub, Brave Search
+  // Optional: Everything else — install what fits your domain.
+
+  "servers": {
+    // ── CODE & DOCUMENTATION (Required) ──────────────────────────
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp@latest"]
+    },
+
+    // ── WEB SEARCH ──────────────────────────────────────────────
+    // "brave-search": {
+    //   "command": "npx",
+    //   "args": ["-y", "@anthropic/mcp-brave-search"],
+    //   "env": {
+    //     "BRAVE_API_KEY": "${input:braveApiKey}"
+    //   }
+    // },
+    // "exa": {
+    //   "command": "npx",
+    //   "args": ["-y", "exa-mcp-server"],
+    //   "env": {
+    //     "EXA_API_KEY": "${input:exaApiKey}"
+    //   }
+    // },
+    // "tavily": {
+    //   "command": "npx",
+    //   "args": ["-y", "tavily-mcp"],
+    //   "env": {
+    //     "TAVILY_API_KEY": "${input:tavilyApiKey}"
+    //   }
+    // },
+
+    // ── FETCH & SCRAPING ────────────────────────────────────────
+    // "fetch": {
+    //   "command": "npx",
+    //   "args": ["-y", "@anthropic/mcp-fetch"]
+    // },
+    // "firecrawl": {
+    //   "command": "npx",
+    //   "args": ["-y", "firecrawl-mcp"],
+    //   "env": {
+    //     "FIRECRAWL_API_KEY": "${input:firecrawlApiKey}"
+    //   }
+    // },
+
+    // ── GITHUB ──────────────────────────────────────────────────
+    // "github": {
+    //   "command": "npx",
+    //   "args": ["-y", "@anthropic/mcp-github"],
+    //   "env": {
+    //     "GITHUB_TOKEN": "${input:githubToken}"
+    //   }
+    // },
+
+    // ── SECURITY & VULNERABILITIES ──────────────────────────────
+    // "snyk": {
+    //   "command": "npx",
+    //   "args": ["-y", "snyk-mcp"],
+    //   "env": {
+    //     "SNYK_TOKEN": "${input:snykToken}"
+    //   }
+    // },
+
+    // ── ACADEMIC & RESEARCH ─────────────────────────────────────
+    // "arxiv": {
+    //   "command": "npx",
+    //   "args": ["-y", "arxiv-mcp-server"]
+    // },
+    // "pubmed": {
+    //   "command": "npx",
+    //   "args": ["-y", "pubmed-mcp-server"]
+    // },
+
+    // ── ERROR TRACKING ──────────────────────────────────────────
+    // "sentry": {
+    //   "command": "npx",
+    //   "args": ["-y", "@sentry/mcp-server"],
+    //   "env": {
+    //     "SENTRY_AUTH_TOKEN": "${input:sentryAuthToken}"
+    //   }
+    // },
+
+    // ── PROJECT MANAGEMENT ──────────────────────────────────────
+    // "linear": {
+    //   "command": "npx",
+    //   "args": ["-y", "linear-mcp"],
+    //   "env": {
+    //     "LINEAR_API_KEY": "${input:linearApiKey}"
+    //   }
+    // },
+    // "notion": {
+    //   "command": "npx",
+    //   "args": ["-y", "notion-mcp"],
+    //   "env": {
+    //     "NOTION_TOKEN": "${input:notionToken}"
+    //   }
+    // },
+
+    // ── INFRASTRUCTURE ──────────────────────────────────────────
+    // "docker": {
+    //   "command": "npx",
+    //   "args": ["-y", "docker-mcp"]
+    // },
+    // "kubernetes": {
+    //   "command": "npx",
+    //   "args": ["-y", "kubernetes-mcp"]
+    // }
+  }
+}

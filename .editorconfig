@@ -1,0 +1,50 @@
+# EditorConfig — Cross-editor consistency
+# https://editorconfig.org
+
+root = true
+
+# Default for all files
+[*]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 2
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# Markdown — trailing whitespace is significant (line breaks)
+[*.md]
+trim_trailing_whitespace = false
+
+# Python — PEP 8 standard
+[*.py]
+indent_size = 4
+
+# Go — tabs per convention
+[*.go]
+indent_style = tab
+indent_size = 4
+
+# Rust — 4-space indent per convention
+[*.rs]
+indent_size = 4
+
+# YAML — 2-space indent
+[*.{yml,yaml}]
+indent_size = 2
+
+# Makefiles — must use tabs
+[Makefile]
+indent_style = tab
+
+# JSON — 2-space indent
+[*.json]
+indent_size = 2
+
+# Shell scripts
+[*.sh]
+indent_size = 2
+
+# Docker
+[Dockerfile*]
+indent_size = 2
